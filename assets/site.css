@@ -152,11 +152,10 @@ section > h2 .note { float: right; font-weight: 400; }
 .prose + .prose { margin-top: 0.9em; }
 
 /* Research vision, set apart from the biography */
-.vision { margin-top: clamp(48px, 5vw, 64px); }
+.vision { container-type: inline-size; margin-top: clamp(48px, 5vw, 64px); }
 .vision-line {
-  max-width: 640px;
   margin: 0 0 30px;
-  font-size: clamp(23px, 2.1vw, 27px);
+  font-size: clamp(21px, 3.5cqi, 27px);
   line-height: 1.35;
   letter-spacing: -0.008em;
   text-wrap: balance;
@@ -173,6 +172,9 @@ section > h2 .note { float: right; font-weight: 400; }
 .vision-parts p { margin: 0; font-size: 18px; line-height: 1.5; text-wrap: pretty; }
 .vision-note { margin-top: 30px; font-style: italic; }
 .vision-note a { font-weight: 400; }
+@container (max-width: 520px) {
+  .vision-parts { grid-template-columns: 1fr; }
+}
 
 /* The compute stack */
 .stack { margin: 0; padding: 0; list-style: none; border-radius: 6px; overflow: hidden; }
@@ -259,7 +261,6 @@ section > h2 .note { float: right; font-weight: 400; }
 }
 
 @media (max-width: 560px) {
-  .vision-parts { grid-template-columns: 1fr; }
   .pub { grid-template-columns: 1fr; }
 }
 
