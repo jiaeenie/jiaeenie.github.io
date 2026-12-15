@@ -144,11 +144,35 @@ section > h2 .note { float: right; font-weight: 400; }
 .prose {
   max-width: 680px;
   margin: 0;
+  font-size: 18px;
   line-height: 1.55;
   text-wrap: pretty;
 }
 .prose + .stack { margin-top: 32px; }
 .prose + .prose { margin-top: 0.9em; }
+
+/* Research vision, set apart from the biography */
+.vision { margin-top: clamp(48px, 5vw, 64px); }
+.vision-line {
+  max-width: 640px;
+  margin: 0 0 30px;
+  font-size: clamp(23px, 2.1vw, 27px);
+  line-height: 1.35;
+  letter-spacing: -0.008em;
+  text-wrap: balance;
+}
+.vision-parts { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 40px; }
+.vision-parts > div { padding-top: 14px; border-top: 1px solid var(--accent); }
+.vision-parts h3 {
+  margin: 0 0 8px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--accent);
+}
+.vision-parts p { margin: 0; font-size: 18px; line-height: 1.5; text-wrap: pretty; }
+.vision-note { margin-top: 30px; font-style: italic; }
+.vision-note a { font-weight: 400; }
 
 /* The compute stack */
 .stack { margin: 0; padding: 0; list-style: none; border-radius: 6px; overflow: hidden; }
@@ -235,6 +259,7 @@ section > h2 .note { float: right; font-weight: 400; }
 }
 
 @media (max-width: 560px) {
+  .vision-parts { grid-template-columns: 1fr; }
   .pub { grid-template-columns: 1fr; }
 }
 

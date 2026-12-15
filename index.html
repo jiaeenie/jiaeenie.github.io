@@ -41,14 +41,27 @@
         <h2>About</h2>
         <p class="prose">I am a PhD student in the <a href="https://www.cst.cam.ac.uk/">Department of Computer Science and Technology</a> at the University of Cambridge, supervised by <a href="https://contactrika.github.io/">Dr. Rika Antonova</a> and <a href="https://www.cl.cam.ac.uk/~rdm34/">Prof. Robert Mullins</a>, and part of <a href="https://camral.github.io/">CamRAL</a>. I previously worked with <a href="https://profiles.imperial.ac.uk/e.johns">Dr. Edward Johns</a> in the <a href="https://www.robot-learning.uk/team">Robot Learning Lab</a> at Imperial College London.</p>
         <p class="prose">My PhD is funded by <a href="https://aicrosssim.github.io/team/">AIxSIM</a>, an <a href="https://www.aria.org.uk/">ARIA</a>-funded cross-stack simulation effort for novel AI hardware, where I also work closely with <a href="https://aaron-zhao123.github.io/">Dr. Aaron Zhao</a>, <a href="https://www.cl.cam.ac.uk/~tmj32/">Prof. Timothy M. Jones</a> and <a href="https://jianyicheng.github.io/">Dr. Jianyi Cheng</a>. I build hardware for agents, and agents for hardware.</p>
-        <p class="prose">I want to see a compute stack that rebuilds itself, where agents become the new paradigm of design space exploration, redesigning the very models, kernels, compilers and instruction sets they run on, with every step checked by proof rather than trust.</p>
+        <div class="vision">
+          <p class="vision-line">Looking ahead, I am building towards automated intelligence that takes on the complex, laborious work of the real&nbsp;world.</p>
+          <div class="vision-parts">
+            <div>
+              <h3>Compute</h3>
+              <p>A compute stack that rebuilds itself, where agents become the new paradigm of design space exploration, redesigning the very models, kernels, compilers and instruction sets they run on, with every step checked by proof rather than trust.</p>
+            </div>
+            <div>
+              <h3>Embodiment</h3>
+              <p>A shared platform that empowers robot-use agents to go beyond pick-and-place, with agentic data collection, generation and simulation that evolve alongside them at scale, and every skill tested for safety before it reaches a real&nbsp;robot.</p>
+            </div>
+          </div>
+          <p class="prose vision-note">If you share this vision and are motivated to build something grand, and build it fast, I am always happy to <a href="mailto:jn517@cam.ac.uk">collaborate</a>.</p>
+        </div>
       </section>
 
       <section id="research">
         <h2>Research, up the stack</h2>
         <ol class="stack" reversed>
           <li class="s1"><span class="stack-tag">Self-improving agents</span><p>Agents that evolve alongside their own evaluators: <a href="#p-rqgm">Red Queen G&ouml;del Machine</a></p></li>
-          <li class="s2"><span class="stack-tag">Serving</span><p>Splitting inference stages across specialised hardware: <a href="#p-disagg">When Does Disaggregation Pay?</a></p></li>
+          <li class="s2"><span class="stack-tag">Serving</span><p>Splitting inference stages across specialised hardware, and configuring heterogeneous serving clusters: <a href="#p-disagg">When Does Disaggregation Pay?</a>, <a href="#p-refit">Refit</a>, <a href="#p-homogeneity">Beyond the Homogeneity Wall</a></p></li>
           <li class="s3"><span class="stack-tag">Kernels</span><p>Close-to-metal kernel generation for emerging hardware, kernel optimisation for GPUs, and formal verification of kernels: <a href="#p-kernelcraft">KernelCraft</a>, <a href="#p-areal">AReaL-TIK</a>, <a href="#p-lark">LARK</a></p></li>
           <li class="s4"><span class="stack-tag">Accelerators</span><p>NPU quantisation and design space exploration for agentic inference:<a href="#p-plena">PLENA</a>, <a href="#p-memex">MemExplorer</a>, <a href="#p-dllm">diffusion language models</a></p></li>
           <li class="s5"><span class="stack-tag">Microarchitecture</span><p>Design space exploration for branch predictors: <a href="#p-pip">PIP</a></p></li>
@@ -170,6 +183,20 @@
             <div>
               <h3><a href="https://arxiv.org/abs/2509.09505">Combating the Memory Walls: Optimization Pathways for Long-Context Agentic LLM Inference</a></h3>
               <p class="authors">H. Wu, C. Xiao, <b>J. Nie</b>, X. Guo, B. Lou, J. T. H. Wong, Z. Mo, C. Zhang, P. Forys, C. Ai, T. Adeniran, W. Luk, H. Fan, J. Cheng, T. M. Jones, R. Antonova, R. Mullins, A. Zhao</p>
+            </div>
+          </li>
+          <li class="pub" id="p-refit">
+            <p class="pub-meta"><b>arXiv</b>2026</p>
+            <div>
+              <h3><a href="https://arxiv.org/abs/2612.15982">Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving</a></h3>
+              <p class="authors">Y. Jiang*, Z. Mao*, <b>J. Nie</b>*, Z. Cao, T. Wang, H. Wu, H. Shen, R. Antonova, R. Mullins, Y. Xu, B. Yuan, F. Fu, A. Chowdhery, A. Aziz, I. Stoica, E. Yoneki</p>
+            </div>
+          </li>
+          <li class="pub" id="p-homogeneity">
+            <p class="pub-meta"><b>arXiv</b>2026</p>
+            <div>
+              <h3><a href="https://arxiv.org/abs/2612.15798">Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters</a></h3>
+              <p class="authors">H. Wu*, C. Xiao*, H. Shen, K. Zheng, Y. Jiang, Z. Cao, K. Wong, C. H. Lau, Z. Mo, Y. Gao, S. Wang, <b>J. Nie</b>, J. Cheng, R. Mullins, I. Shumailov, A. Zhao</p>
             </div>
           </li>
           <li class="pub" id="p-lark">
