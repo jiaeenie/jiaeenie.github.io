@@ -220,6 +220,11 @@ section > h2 .note { float: right; font-weight: 400; }
 .logo img { display: block; width: 36px; height: 36px; object-fit: contain; }
 .role-line { margin-top: 4px; }
 
+/* Shared institution layout for education, industry and teaching. */
+.experience .pub-meta { margin: 0; }
+.experience .role-line { font-size: 16px; }
+.entry-detail { grid-column: 2; }
+
 .place { display: block; white-space: nowrap; }
 .colophon { color: var(--muted); }
 
