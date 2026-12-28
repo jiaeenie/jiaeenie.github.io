@@ -2,20 +2,20 @@
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap");
 
 :root {
-  --bg: #faf7f0;
-  --ink: #23302b;
-  --muted: #6f736a;
-  --rule: #e3dece;
-  --accent: #2c5a4d;
-  --glow: #efe7d2;
+  --bg: #faf8f1;
+  --ink: #1d1a16;
+  --muted: #6c675d;
+  --rule: #e6e1d3;
+  --accent: #755c10;
+  --glow: #f0ead6;
   /* Strata of the compute stack, agents at the top, silicon at the bottom */
-  --s1: #f1ebdb;
-  --s2: #e0dfc9;
-  --s3: #b9c9b4;
-  --s4: #4f7a6a;
-  --s5: #1f3b34;
-  --s-ink: #23302b;
-  --s-ink-deep: #f6f2e6;
+  --s1: #f4f0e5;
+  --s2: #e9e2cf;
+  --s3: #d6ccb0;
+  --s4: #736a4d;
+  --s5: #2b2820;
+  --s-ink: #1d1a16;
+  --s-ink-deep: #f7f3e6;
   --display: "Instrument Serif", Georgia, serif;
   --serif: "Newsreader", Georgia, serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
@@ -25,17 +25,17 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #141a18;
-    --ink: #ebe6d9;
-    --muted: #979c92;
-    --rule: #2b3430;
-    --accent: #9cc7b6;
-    --glow: #24302b;
-    --s1: #d9d3c0;
-    --s2: #c2c6b0;
-    --s3: #9db3a0;
-    --s4: #4f7a6a;
-    --s5: #2a4c43;
+    --bg: #151310;
+    --ink: #f0ebdf;
+    --muted: #a29c90;
+    --rule: #2d2a25;
+    --accent: #d3b76a;
+    --glow: #23201a;
+    --s1: #d8d2c2;
+    --s2: #c8c0ab;
+    --s3: #b0a688;
+    --s4: #6b6347;
+    --s5: #35312a;
     color-scheme: dark;
   }
 }
