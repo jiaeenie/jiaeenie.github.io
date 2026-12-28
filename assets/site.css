@@ -249,6 +249,8 @@ section > h2 .note { float: right; color: var(--ink); }
 .experience .role-line + .role-line { margin-top: 4px; }
 
 .place { display: block; white-space: nowrap; }
+.sign-off, .colophon { text-align: right; }
+.sign-off { margin: 0 0 12px; font-family: var(--hand); font-size: 19px; text-wrap: balance; }
 .colophon { color: var(--muted); }
 
 /* A quiet entrance */
