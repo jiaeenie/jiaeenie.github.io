@@ -1,5 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400&text=%E8%81%82%E4%BD%B3%E8%89%BA&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=La+Belle+Aurore&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap");
 
 :root {
   --bg: #faf8f1;
@@ -16,9 +16,11 @@
   --s5: #2b2820;
   --s-ink: #1d1a16;
   --s-ink-deep: #f7f3e6;
+  --lamp-glow: 0%;
   --display: "Instrument Serif", Georgia, serif;
   --serif: "Newsreader", Georgia, serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --hand: "La Belle Aurore", cursive;
   --top: clamp(72px, 15vh, 156px);
   color-scheme: light;
 }
@@ -36,6 +38,7 @@
     --s3: #b0a688;
     --s4: #6b6347;
     --s5: #35312a;
+    --lamp-glow: 18%;
     color-scheme: dark;
   }
 }
@@ -84,12 +87,25 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   min-height: 100vh;
   padding: var(--top) 0 44px;
 }
-.portrait {
+.portrait { position: relative; container-type: inline-size; width: 216px; margin: 0 0 26px; }
+.portrait img {
   display: block;
-  width: 216px;
+  width: 100%;
   height: auto;
-  margin-bottom: 26px;
   border-radius: 6px;
+  box-shadow: 0 0 40px color-mix(in srgb, #e8c27a var(--lamp-glow), transparent);
+  transition: box-shadow 0.4s ease;
+}
+.portrait:hover { --lamp-glow: 55%; }
+.portrait figcaption {
+  position: absolute;
+  right: 3cqi;
+  bottom: 1.5cqi;
+  font-family: var(--hand);
+  font-size: 5cqi;
+  white-space: nowrap;
+  color: var(--s-ink-deep);
+  text-shadow: 0 1px 2px rgb(0 0 0 / 0.6);
 }
 .identity h1 {
   margin: 0;
@@ -109,7 +125,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 }
 .role { margin: 14px 0 0; font-size: 17px; line-height: 1.4; color: var(--muted); }
 
-.mono, .toc, .links, .stack-tag, .pub-meta, .colophon {
+.mono, .toc, .links, .stack-tag, .pub-meta, .pubs-label, .colophon {
   font-family: var(--mono);
   font-size: 12.5px;
   letter-spacing: 0.01em;
@@ -139,7 +155,7 @@ section > h2 {
   color: var(--muted);
 }
 
-section > h2 .note { float: right; font-weight: 400; }
+section > h2 .note { float: right; color: var(--ink); }
 
 .prose {
   max-width: 680px;
@@ -198,6 +214,7 @@ section > h2 .note { float: right; font-weight: 400; }
 
 /* Publications */
 .pubs { margin: 0; padding: 0; list-style: none; }
+.pubs-label { margin: 36px 0 8px; font-weight: 500; color: var(--muted); }
 .pub {
   display: grid;
   grid-template-columns: 108px minmax(0, 1fr);
@@ -211,7 +228,8 @@ section > h2 .note { float: right; font-weight: 400; }
 .pub + .pub { border-top: 1px solid var(--rule); }
 .pub:target { background: var(--glow); box-shadow: 0 0 0 12px var(--glow); border-top-color: transparent; }
 .pub h3 { margin: 0; font-size: 18px; font-weight: 500; line-height: 1.3; text-wrap: pretty; }
-.pub h3 a { text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+.pub h3 a { text-decoration-color: transparent; }
+.pub h3 a:hover { text-decoration-color: currentColor; }
 .authors { margin: 4px 0 0; font-size: 15px; line-height: 1.42; color: var(--muted); }
 .authors b { font-weight: 500; color: var(--ink); }
 
@@ -240,6 +258,9 @@ section > h2 .note { float: right; font-weight: 400; }
 }
 .identity, .content { animation: rise 0.7s ease both; }
 .content { animation-delay: 0.12s; }
+@supports (animation-timeline: view()) {
+  section { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 35%; }
+}
 
 @media (min-width: 901px) and (max-height: 960px) {
   :root { --top: clamp(56px, 10vh, 96px); }
@@ -254,6 +275,7 @@ section > h2 .note { float: right; font-weight: 400; }
 
 @media (min-width: 901px) and (max-height: 740px) {
   .portrait { width: 128px; }
+  .portrait figcaption { display: none; }
   .toc { margin-top: 20px; }
   .links { padding-top: 20px; }
 }
